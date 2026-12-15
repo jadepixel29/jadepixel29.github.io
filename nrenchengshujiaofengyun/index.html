@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>女人成熟叫风韵_风韵女人的气质修炼_成熟女性魅力在线指南</title>
+<meta name="description" content="女人成熟叫风韵，本站解读成熟女性的气质养成、穿搭风格、心态修炼与生活美学，带你读懂风韵女人的从容魅力与优雅日常。">
+<meta name="keywords" content="女人成熟叫风韵,风韵女人,成熟女性气质,优雅女性魅力,气质修炼">
+<meta name="author" content="风韵女人">
+<meta property="og:title" content="女人成熟叫风韵">
+<meta property="og:description" content="解读成熟女性的气质养成、穿搭风格、心态修炼与生活美学。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#7C4A5A;
+  --primary-dark:#5E3442;
+  --primary-light:#A97588;
+  --accent:#C9A227;
+  --ink:#2E2A2C;
+  --ink-soft:#5B5357;
+  --line:#E5DCDD;
+  --bg:#FBF8F9;
+  --card:#FFFFFF;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(124,74,90,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--primary);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* 顶部进度条 */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--primary),var(--accent));z-index:99;transition:width .1s linear;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,248,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;letter-spacing:.04em;color:var(--primary-dark);}
+.logo:hover{text-decoration:none;color:var(--primary);}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  background:radial-gradient(circle at 30% 30%,var(--primary-light),var(--primary-dark));
+  box-shadow:0 3px 10px rgba(124,74,90,.35);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  border-radius:10px;padding:.45rem .7rem;cursor:pointer;color:var(--primary-dark);font-size:1rem;
+}
+.nav-list{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.93rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus{background:#F2E7EA;color:var(--primary-dark);text-decoration:none;}
+.nav-list a.active{background:var(--primary);color:#fff;}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#F7EFF1 0%,#FDF9FA 55%,#F3E9EC 100%);
+  padding:clamp(2.5rem,6vw,5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-12%;
+  width:46vw;height:46vw;max-width:600px;max-height:600px;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,162,39,.16),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--accent);
+  border:1px solid rgba(201,162,39,.45);border-radius:999px;padding:.25rem .9rem;margin-bottom:1rem;
+  background:#fffdf6;
+}
+h1{
+  font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.25;margin:0 0 1rem;
+  letter-spacing:.02em;color:var(--primary-dark);
+}
+h1 em{font-style:normal;color:var(--accent);}
+.hero p{color:var(--ink-soft);font-size:clamp(.98rem,1.6vw,1.08rem);margin:0 0 1.6rem;max-width:38em;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  padding:.75rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  background:var(--primary);color:#fff;box-shadow:0 6px 18px rgba(124,74,90,.28);
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(124,74,90,.34);text-decoration:none;color:#fff;}
+.btn.ghost{background:#fff;color:var(--primary-dark);border-color:var(--line);box-shadow:none;}
+.btn.ghost:hover{background:#F7EFF1;color:var(--primary-dark);}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);position:relative;}
+.hero-figure img{aspect-ratio:4/4.4;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.4rem 1rem .8rem;
+  font-size:.82rem;color:#fff;
+  background:linear-gradient(transparent,rgba(46,42,44,.75));
+}
+
+/* 通用 section */
+section{padding:clamp(2.5rem,5vw,4.5rem) 0;}
+.section-head{max-width:46em;margin-bottom:2rem;}
+.section-head .kicker{font-size:.78rem;letter-spacing:.2em;color:var(--accent);font-weight:700;}
+h2{
+  font-size:clamp(1.45rem,3.2vw,2.05rem);line-height:1.35;margin:.4rem 0 .7rem;
+  color:var(--primary-dark);letter-spacing:.02em;
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+h3{font-size:clamp(1.08rem,2vw,1.28rem);margin:0 0 .5rem;color:var(--primary-dark);}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 10px rgba(124,74,90,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#DCC9CE;}
+.card p{color:var(--ink-soft);margin:.4rem 0 0;font-size:.95rem;}
+.card .num{
+  font-family:Georgia,serif;font-size:1.6rem;color:var(--accent);
+  display:block;margin-bottom:.4rem;line-height:1;
+}
+.icon-badge{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:#F5E9EC;color:var(--primary-dark);font-size:1.15rem;margin-bottom:.8rem;
+}
+
+/* 关于 / 图文块 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.about-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.about-grid img{aspect-ratio:5/4;object-fit:cover;}
+.about-text p{color:var(--ink-soft);}
+.stat-row{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:1.2rem;}
+.stat b{display:block;font-size:1.6rem;color:var(--primary);font-family:Georgia,serif;line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+/* 内容条块 */
+.quote-block{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.8rem);
+  position:relative;overflow:hidden;
+}
+.quote-block::before{content:"“";position:absolute;left:.6rem;top:-.4rem;font-size:7rem;color:rgba(255,255,255,.14);font-family:Georgia,serif;}
+.quote-block p{font-size:clamp(1.02rem,2vw,1.2rem);line-height:1.9;margin:0;position:relative;}
+.quote-block cite{display:block;margin-top:1rem;font-style:normal;font-size:.88rem;color:#F2DCC1;}
+
+/* 筛选 + 搜索 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.87rem;cursor:pointer;color:var(--ink-soft);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary-dark);}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;}
+.search-box{display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .35rem .35rem 1rem;}
+.search-box input{border:none;outline:none;font:inherit;font-size:.92rem;background:transparent;width:11rem;color:var(--ink);}
+.search-box button{
+  border:none;background:var(--primary);color:#fff;border-radius:999px;
+  padding:.4rem .9rem;font-size:.85rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--primary-dark);}
+
+/* 文章卡片 */
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.post img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.post-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1;}
+.tag{display:inline-block;font-size:.74rem;letter-spacing:.08em;color:var(--primary);background:#F5E9EC;border-radius:6px;padding:.15rem .55rem;margin-bottom:.6rem;}
+.post-body p{color:var(--ink-soft);font-size:.93rem;margin:.3rem 0 1rem;flex:1;}
+.post-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;border-top:1px dashed var(--line);padding-top:.8rem;font-size:.82rem;color:var(--ink-soft);}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.28rem .75rem;cursor:pointer;font-size:.82rem;color:var(--ink-soft);
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--primary-light);color:var(--primary-dark);}
+.like-btn.liked{background:#FBEDF0;border-color:var(--primary-light);color:var(--primary-dark);font-weight:600;}
+.like-btn.liked .heart{transform:scale(1.18);}
+.heart{display:inline-block;transition:transform .2s;}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;}
+.faq-item + .faq-item{border-top:1px solid var(--line);}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;cursor:pointer;font:inherit;
+  font-weight:600;color:var(--primary-dark);padding:1.05rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s;
+}
+.faq-q:hover{background:#FBF4F6;}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;transition:transform .25s;line-height:1;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.94rem;}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;}
+
+/* 时间线 */
+.timeline{position:relative;margin:0;padding:0 0 0 1.5rem;list-style:none;border-left:2px solid #E7D6DA;}
+.timeline li{position:relative;padding:0 0 1.6rem 1.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.72rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px #FBF8F9;
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem;}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+
+/* 订阅 / 反馈 */
+.subscribe{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.5rem,4vw,2.2rem);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.5rem;align-items:center;
+}
+.subscribe form{display:flex;flex-wrap:wrap;gap:.6rem;}
+.subscribe input[type=email]{
+  flex:1 1 12rem;border:1px solid var(--line);border-radius:999px;padding:.7rem 1.1rem;font:inherit;font-size:.93rem;
+}
+.subscribe .msg{font-size:.85rem;margin:.7rem 0 0;min-height:1.2em;color:var(--primary-dark);}
+
+/* 页脚 */
+.site-footer{background:#2C2427;color:#E6DDDF;padding:clamp(2rem,4vw,3rem) 0 1.2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p,.site-footer li{color:#B9AEB1;font-size:.9rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#D9C7CB;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid #443A3D;margin-top:2rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8E8387;}
+
+/* 浮动按钮 */
+.float-bar{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:column;gap:.6rem;z-index:60;}
+.float-btn{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--primary-dark);cursor:pointer;font-size:1.05rem;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s,background .2s;
+}
+.float-btn.show{opacity:1;pointer-events:auto;}
+.float-btn:hover{background:#F7EFF1;transform:translateY(-2px);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#2C2427;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal{position:fixed;inset:0;background:rgba(46,42,44,.55);display:grid;place-items:center;padding:1rem;z-index:110;opacity:0;pointer-events:none;transition:opacity .22s;}
+.modal.show{opacity:1;pointer-events:auto;}
+.modal-panel{
+  background:#fff;border-radius:16px;padding:1.6rem;width:min(100%,30rem);box-shadow:0 20px 50px rgba(0,0,0,.25);
+  transform:translateY(10px);transition:transform .22s;max-height:86vh;overflow:auto;
+}
+.modal.show .modal-panel{transform:none;}
+.modal-panel h3{margin-top:0;}
+.modal-panel p{color:var(--ink-soft);font-size:.94rem;}
+.modal-close{float:right;border:none;background:#F5E9EC;color:var(--primary-dark);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .hero-figure img{aspect-ratio:16/10;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .nav-toggle{display:block;}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 1rem 1rem;
+    box-shadow:0 12px 24px rgba(124,74,90,.10);
+    display:none;
+  }
+  .nav-list.open{display:flex;}
+  .nav-list a{border-radius:10px;padding:.7rem .8rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .about-grid,.subscribe{grid-template-columns:1fr;}
+  .search-box{width:100%;}
+  .search-box input{width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+}
+@media (max-width:380px){
+  .logo{font-size:1.05rem;}
+  .logo-mark{width:32px;height:32px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"风韵女人",
+  "url":"https://www.fengyun-women.example/",
+  "description":"女人成熟叫风韵，解读成熟女性的气质养成、穿搭风格、心态修炼与生活美学。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"风韵女人",
+    "slogan":"成熟是一种被看见的美"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.fengyun-women.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="风韵女人 首页">
+      <span class="logo-mark" aria-hidden="true">韵</span>
+      <span>风韵女人</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#meaning">何谓风韵</a></li>
+        <li><a href="#dimensions">四大维度</a></li>
+        <li><a href="#articles">气质专栏</a></li>
+        <li><a href="#stages">成长阶段</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#subscribe">加入订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">成熟是一种被看见的美</span>
+        <h1 id="hero-title">女人成熟叫<em>风韵</em>，是岁月沉淀后的从容与光</h1>
+        <p>风韵不是被年龄定义的标签，而是在年复一年的生活里，慢慢长出来的舒展、笃定与柔软。我们相信，当一位女性开始懂得为自己的节奏留白，她的眉眼之间自有一种他人无法复制的风情。这里汇聚关于风韵女人的气质养成、体态管理、穿搭美学与内心修炼，陪你把成熟活成底气。</p>
+        <div class="btn-row">
+          <a class="btn" href="#articles">阅读气质专栏</a>
+          <a class="btn ghost" href="#subscribe">加入风韵社区</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=70" alt="一位成熟女性在自然光下从容微笑，展现风韵女人的优雅气质" loading="eager" width="900" height="990">
+        <figcaption>风韵的底色，是内心的松弛与自我接纳</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="meaning" aria-labelledby="meaning-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">UNDERSTANDING</span>
+        <h2 id="meaning-title">何谓风韵：成熟女性魅力的三个关键词</h2>
+        <p>当人们说“女人成熟叫风韵”，说的其实是一种由内而外散发的状态。它不依赖浓妆，也不靠刻意的姿态，而来自对自我的清晰认知与长期的生活修养。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true">◆</span>
+          <h3>从容：不被时间催促</h3>
+          <p>从容是风韵女人最显眼的底色。面对突发状况不慌不忙，面对他人的评价不急不躁，说话有停顿，走路有节奏。这种从容来自对生活的掌控感，也来自对不确定的坦然接受。你会发现，越是从容的女性，越让人愿意靠近。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true">❖</span>
+          <h3>笃定：知道自己要什么</h3>
+          <p>笃定不是固执，而是清楚自己的边界与喜好。她知道自己适合什么样的颜色、交什么样的朋友、把时间花在哪里。成熟女性的魅力，许多时候就藏在这份“不必解释”的笃定里，那是一种长期自我了解之后才会有的清醒。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true">✿</span>
+          <h3>柔软：保有温度与好奇</h3>
+          <p>风韵从不等于高冷。真正有风韵的女人，仍会为一朵花停下脚步，会因为一句真诚的感谢而心动。柔软让她不被生活的粗砺磨掉棱角之外的光泽，也让她的成熟里始终留着一点生机与少女感，这才是耐看的来源。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="dimensions" aria-labelledby="dimensions-title" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FOUR DIMENSIONS</span>
+        <h2 id="dimensions-title">风韵女人的四个修炼维度</h2>
+        <p>风韵不是玄学，它可以在日常中被具体地练习。我们把长期的观察整理为体态、穿搭、言谈与心态四个方向，帮助你把抽象的“气质”拆解成可执行的小事。</p>
+      </div>
+      <div class="about-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="成熟女性阅读与思考的日常场景，体现风韵女人的内在修养" loading="lazy" width="800" height="640">
+        </figure>
+        <div class="about-text">
+          <h3>体态与穿搭：先站直，再谈气质</h3>
+          <p>肩背舒展、颈线干净，是所有风韵美学的起点。每天十分钟的肩颈拉伸，比昂贵的外套更能改变一个人的气场。穿搭上，成熟女性不必追逐潮流，选择适合自己肤色与骨架的哑光色系，重视面料垂坠感与合身度，一条剪裁利落的长裤、一件质地良好的针织衫，就足以撑起整个人的风度。</p>
+          <h3>言谈与心态：把话说慢，把事看淡</h3>
+          <p>说话慢一点，声调低一点，会比提高音量更有力量。风韵女人不急于表达，也不屑于争论，她更愿意用询问代替断言，用沉默代替辩解。当一个人内心的评价体系稳定下来，她就不需要从别人的目光里寻找确认，这份稳定会自然地在面容与姿态上呈现出来。</p>
+          <div class="stat-row">
+            <div class="stat"><b>4</b><span>修炼维度</span></div>
+            <div class="stat"><b>12</b><span>气质专栏主题</span></div>
+            <div class="stat"><b>30+</b><span>实用日常练习</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="quote-title">
+    <div class="wrap">
+      <blockquote class="quote-block">
+        <p id="quote-title">年轻的时候，我们用力地让别人看见自己；成熟以后，我们学会了安静地看见自己。风韵，就是那份不再费力、依然好看的从容。</p>
+        <cite>—— 风韵女人 · 编辑手记</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="articles" aria-labelledby="articles-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">COLUMN</span>
+        <h2 id="articles-title">气质专栏：风韵女人的日常实践</h2>
+        <p>按主题筛选，或直接搜索你关心的关键词，例如“穿搭”“体态”“心态”。每一篇文章都指向同一个问题：成熟之后，如何把风韵落到具体的生活里。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="主题筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="体态" aria-pressed="false">体态</button>
+          <button class="chip" data-filter="穿搭" aria-pressed="false">穿搭</button>
+          <button class="chip" data-filter="心态" aria-pressed="false">心态</button>
+          <button class="chip" data-filter="言谈" aria-pressed="false">言谈</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索专栏文章</label>
+          <input id="searchInput" type="search" placeholder="搜索气质专栏…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="postGrid">
+        <article class="post" data-tags="体态">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=700&q=70" alt="女性在晨光中进行肩颈拉伸练习，塑造风韵女人的优雅体态" loading="lazy" width="700" height="438">
+          <div class="post-body">
+            <span class="tag">体态</span>
+            <h3>肩颈舒展：风韵女人的第一堂体态课</h3>
+            <p>久坐带来的圆肩与探颈，会让再好的气质打折扣。本文给出每天十分钟的肩颈放松流程，帮助成熟女性找回干净的颈线与舒展的肩背，让风韵从姿态开始建立。</p>
+            <div class="post-meta">
+              <span>12 月 2 日 · 阅读 6 分钟</span>
+              <button class="like-btn" data-likes="128" type="button"><span class="heart" aria-hidden="true">♡</span><span class="n">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="穿搭">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=70" alt="成熟女性的极简衣柜与质感面料穿搭，展现风韵女人的穿搭美学" loading="lazy" width="700" height="438">
+          <div class="post-body">
+            <span class="tag">穿搭</span>
+            <h3>少而精：风韵女人的极简衣柜法则</h3>
+            <p>成熟女性的穿搭，重点不在数量而在秩序。从色彩统一、面料垂坠、版型合身三个角度出发，教你用二十件基础单品搭出稳定的个人风格，让日常出门不再纠结。</p>
+            <div class="post-meta">
+              <span>12 月 1 日 · 阅读 5 分钟</span>
+              <button class="like-btn" data-likes="96" type="button"><span class="heart" aria-hidden="true">♡</span><span class="n">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="心态">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=700&q=70" alt="女性独处时安静思考的瞬间，呈现成熟女性内心的笃定" loading="lazy" width="700" height="438">
+          <div class="post-body">
+            <span class="tag">心态</span>
+            <h3>不必解释：风韵女人的情绪边界感</h3>
+            <p>为什么越成熟的女性越少争辩？因为她们明白，情绪消耗是最昂贵的成本。学会区分“需要回应”与“可以放过”的事，是成熟女性心态修炼中最重要的一课。</p>
+            <div class="post-meta">
+              <span>11 月 30 日 · 阅读 7 分钟</span>
+              <button class="like-btn" data-likes="204" type="button"><span class="heart" aria-hidden="true">♡</span><span class="n">204</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="言谈">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=70" alt="成熟女性在交谈中微笑倾听，体现风韵女人的言谈修养" loading="lazy" width="700" height="438">
+          <div class="post-body">
+            <span class="tag">言谈</span>
+            <h3>把话说慢：声音里的从容感训练</h3>
+            <p>语速快往往暴露紧张。通过呼吸控制与停顿练习，让声音沉稳下来，也让对方更愿意听你把话说完。风韵女人的言谈，胜在温和而笃定，而非伶俐与锋利。</p>
+            <div class="post-meta">
+              <span>11 月 28 日 · 阅读 4 分钟</span>
+              <button class="like-btn" data-likes="73" type="button"><span class="heart" aria-hidden="true">♡</span><span class="n">73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="穿搭">
+          <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=700&q=70" alt="女性搭配丝巾与低饱和配色，展示风韵女人的色彩修养" loading="lazy" width="700" height="438">
+          <div class="post-body">
+            <span class="tag">穿搭</span>
+            <h3>低饱和配色：成熟女性的色彩修养</h3>
+            <p>灰粉、雾蓝、燕麦与酒红，是风韵女人衣橱里最值得投资的色系。它们不喧闹，却能衬托肤色与气色，让人在人群中显得安静而有分量。</p>
+            <div class="post-meta">
+              <span>11 月 26 日 · 阅读 5 分钟</span>
+              <button class="like-btn" data-likes="118" type="button"><span class="heart" aria-hidden="true">♡</span><span class="n">118</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="心态">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=70" alt="女性在安静空间里冥想呼吸，培养成熟女性的松弛心态" loading="lazy" width="700" height="438">
+          <div class="post-body">
+            <span class="tag">心态</span>
+            <h3>情绪留白：给成熟女性的松弛练习</h3>
+            <p>松弛感并非天生，而是有意识地为自己留出缓冲。本文分享三个简单可执行的留白习惯，让忙碌的成熟女性在日程缝隙里找回呼吸与耐心。</p>
+            <div class="post-meta">
+              <span>11 月 24 日 · 阅读 6 分钟</span>
+              <button class="like-btn" data-likes="157" type="button"><span class="heart" aria-hidden="true">♡</span><span class="n">157</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="体态">
+          <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=700&q=70" alt="女性站立时的挺拔与放松体态，呈现风韵女人的气度" loading="lazy" width="700" height="438">
+          <div class="post-body">
+            <span class="tag">体态</span>
+            <h3>站姿与会呼吸：气场从脚下开始</h3>
+            <p>重心稳定、脚掌均匀受力、腹部微收而不僵硬，这些细节决定了一个人站得是否好看。配合腹式呼吸练习，让风韵的从容从身体底层长出来。</p>
+            <div class="post-meta">
+              <span>11 月 22 日 · 阅读 5 分钟</span>
+              <button class="like-btn" data-likes="88" type="button"><span class="heart" aria-hidden="true">♡</span><span class="n">88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="言谈">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=700&q=70" alt="成熟女性在会议中自信表达，体现出风韵女人的职场风度" loading="lazy" width="700" height="438">
+          <div class="post-body">
+            <span class="tag">言谈</span>
+            <h3>职场风度：成熟女性的表达分寸</h3>
+            <p>在会议与谈判中，风韵女人不靠强势取胜，而是用清晰的逻辑、稳定的语速与恰到好处的倾听，赢得真正的尊重。分寸感，是成熟女性最贵的社交资产。</p>
+            <div class="post-meta">
+              <span>11 月 20 日 · 阅读 6 分钟</span>
+              <button class="like-btn" data-likes="132" type="button"><span class="heart" aria-hidden="true">♡</span><span class="n">132</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="心态">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="女性在书桌前记录生活与阅读，体现风韵女人的自我成长" loading="lazy" width="700" height="438">
+          <div class="post-body">
+            <span class="tag">心态</span>
+            <h3>长期主义：把成熟活成一种复利</h3>
+            <p>风韵是一点一滴积累出来的结果。每天读十页书、每周走一次长路、每月为自己留一个完整的下午，这些微小而持续的动作，会在几年后回馈成脸上的从容。</p>
+            <div class="post-meta">
+              <span>11 月 18 日 · 阅读 7 分钟</span>
+              <button class="like-btn" data-likes="176" type="button"><span class="heart" aria-hidden="true">♡</span><span class="n">176</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的文章，试试更换关键词，例如“体态”“穿搭”或“心态”。</p>
+    </div>
+  </section>
+
+  <section id="stages" aria-labelledby="stages-title" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">GROWTH PATH</span>
+        <h2 id="stages-title">从紧绷到舒展：风韵的四个成长阶段</h2>
+        <p>多数成熟女性都经历过相似的心理路径。了解自己此刻站在哪个阶段，比盲目模仿任何人设都更有用。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>觉察期：开始对自己感兴趣</h3>
+          <p>你不再只关心别人怎么看你，而是第一次认真问自己：我喜欢什么颜色、什么生活节奏、什么样的关系。这一步往往发生在一次疲惫之后，但它是一切风韵的起点。</p>
+        </li>
+        <li>
+          <h3>整理期：剪掉不属于自己的东西</h3>
+          <p>衣柜清理、社交精简、日程减法。这个阶段的女性会明显感觉到“轻”，因为她们开始用取舍代替堆积，学会了让空间、关系与思绪都保持呼吸的余地。</p>
+        </li>
+        <li>
+          <h3>稳定期：内心秩序建立</h3>
+          <p>评价体系不再依赖外界，情绪波动变小，做事有了自己的准绳。外表上未必张扬，但眼神笃定、姿态稳定，这就是别人口中的“有风韵”。</p>
+        </li>
+        <li>
+          <h3>舒展期：温柔而有力量</h3>
+          <p>到了这个阶段，成熟不再需要证明。她可以柔软，也可以坚定；可以沉默，也可以表达；既不害怕变老，也不回避热爱。风韵至此，成为一种自然的生命状态。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Q &amp; A</span>
+        <h2 id="faq-title">关于风韵女人的常见问答</h2>
+        <p>以下问题来自读者的真实提问整理，涉及气质、年龄、穿搭与心态等高频关注点。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">风韵一定要等到一定年龄才有吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不必。风韵的核心是自我认知与从容的状态，而不是年龄数字。有人在二十八岁就活得舒展笃定，也有人五十岁仍在为他人目光焦虑。年龄会带来阅历，但真正把阅历转化为风韵的，是主动的觉察与修炼。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成熟女性如何挑选适合自己的穿搭风格？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议从三个问题入手：我的肤色偏冷还是偏暖？我的骨架偏直还是偏曲？我日常的场合作息是什么？确定这三点后，再选择色彩统一、面料有垂坠感、版型合身的基础单品，风格自然就会稳定下来。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">体态练习需要每天花很长时间吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不需要。重要的不是时长，而是频率与质量。每天十分钟的肩颈放松、腹式呼吸与靠墙站立，坚持三个月就会在照片里看到明显变化。比一次练两小时更有效的，是每天不断的小动作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何在繁忙工作中保持松弛的心态？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>关键是预留缓冲。把日程排到八分满而不是十分满，在任务之间插入五分钟的空白，遇到突发状况先处理呼吸再处理事情。松弛不是无事可做，而是有余量应对变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">风韵女人和“装成熟”有什么区别？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>装出来的成熟往往用力过猛，表现为刻意的冷淡、过度克制的表情与不自然的姿态；真正的风韵恰恰相反，是松弛的、自然的、允许自己真实的。判断标准很简单：越省力的状态，越接近风韵。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="subscribe-title" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="kicker" style="font-size:.78rem;letter-spacing:.2em;color:var(--accent);font-weight:700;">WEEKLY LETTER</span>
+          <h2 id="subscribe-title" style="margin-top:.4rem;">每周一封信，陪你慢慢修风韵</h2>
+          <p style="color:var(--ink-soft);margin:0;">我们不贩卖焦虑，只分享可执行的气质练习、穿搭思路与心态笔记。填写邮箱即可加入风韵社区，随时可退订。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label class="sr-only" for="email">邮箱地址</label>
+            <input id="email" type="email" name="email" placeholder="请输入你的邮箱" required>
+            <button class="btn" type="submit">立即订阅</button>
+          </form>
+          <p class="msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>风韵女人</h3>
+        <p>女人成熟叫风韵。我们记录成熟女性的气质养成、体态管理、穿搭美学与内心修炼，愿每一位女性都能把年龄活成底气，把从容活成风景。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#meaning">何谓风韵</a></li>
+          <li><a href="#dimensions">四大维度</a></li>
+          <li><a href="#articles">气质专栏</a></li>
+          <li><a href="#stages">成长阶段</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#articles">风韵女人的穿搭修养</a></li>
+          <li><a href="#articles">成熟女性体态训练</a></li>
+          <li><a href="#articles">情绪边界感练习</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@fengyun-women.example</li>
+          <li>内容合作：press@fengyun-women.example</li>
+          <li>投稿通道：欢迎分享你的风韵故事</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 风韵女人 · 保留所有权利</span>
+      <span>女人成熟叫风韵，从容即美</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-bar">
+  <button class="float-btn" id="copyBtn" type="button" title="复制链接" aria-label="复制当前页面链接">🔗</button>
+  <button class="float-btn" id="topBtn" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="reportClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="reportTitle">投稿 / 反馈</h3>
+    <p>欢迎分享你的风韵故事，或告诉我们页面哪里可以做得更好。提交后我们会在一周内回复。</p>
+    <form id="reportForm">
+      <label class="sr-only" for="reportText">内容</label>
+      <textarea id="reportText" rows="4" style="width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font:inherit;font-size:.93rem;" placeholder="写下你的建议或故事片段…" required></textarea>
+      <div style="margin-top:.9rem;"><button class="btn" type="submit">提交反馈</button></div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 顶部进度条 */
+  var progress=document.getElementById('progress');
+  function updateProgress(){
+    var h=document.documentElement;
+    var total=h.scrollHeight-h.clientHeight;
+    var top=h.scrollTop||document.body.scrollTop;
+    progress.style.width=(total>0?(top/total)*100:0)+'%';
+  }
+  window.addEventListener('scroll',updateProgress,{passive:true});
+  updateProgress();
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navList=document.getElementById('navList');
+  navToggle.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+      document.querySelectorAll('.nav-list a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  var topBtn=document.getElementById('topBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，分享给朋友吧');},function(){fallbackCopy(url);});
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('链接已复制，分享给朋友吧');}
+    catch(err){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=btn.querySelector('.n');
+      var count=parseInt(btn.dataset.likes,10)||0;
+      var liked=btn.classList.toggle('liked');
+      count+=liked?1:-1;
+      btn.dataset.likes=count;
+      n.textContent=count;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      if(liked){showToast('已点赞，感谢你的喜欢');}
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var posts=Array.prototype.slice.call(document.querySelectorAll('.post'));
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('searchInput');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    posts.forEach(function(p){
+      var tags=p.dataset.tags||'';
+      var text=p.textContent.toLowerCase();
+      var matchTag=(currentFilter==='all')||tags.indexOf(currentFilter)>-1;
+      var matchKw=(kw==='')||text.indexOf(kw)>-1;
+      var show=matchTag&&matchKw;
+      p.style.display=show?'':'none';
+      if(show){visible++;}
+    });
+    emptyTip.hidden=visible>0;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      currentFilter=c.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchBtn=document.getElementById('searchBtn');
+  searchBtn.addEventListener('click',function(){
+    applyFilter();
+    if(searchInput.value.trim()===''){showToast('请输入关键词，例如“穿搭”');}
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('email').value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){
+      subMsg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      subMsg.style.color='#B23A48';
+      return;
+    }
+    subMsg.textContent='订阅成功，下一封信将在周一清晨送达你的邮箱。';
+    subMsg.style.color='var(--primary-dark)';
+    subForm.reset();
+    showToast('订阅成功，欢迎加入风韵社区');
+  });
+
+  /* 投稿 / 反馈弹窗 */
+  var reportModal=document.getElementById('reportModal');
+  var reportClose=document.getElementById('reportClose');
+  var reportForm=document.getElementById('reportForm');
+  document.querySelectorAll('a[href="#subscribe"]').forEach(function(link){
+    link.addEventListener('click',function(e){
+      if(link.textContent.indexOf('投稿')>-1){
+        e.preventDefault();
+        reportModal.classList.add('show');
+      }
+    });
+  });
+  reportClose.addEventListener('click',function(){reportModal.classList.remove('show');});
+  reportModal.addEventListener('click',function(e){
+    if(e.target===reportModal){reportModal.classList.remove('show');}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){reportModal.classList.remove('show');}
+  });
+  reportForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    reportModal.classList.remove('show');
+    reportForm.reset();
+    showToast('已收到你的反馈，感谢分享');
+  });
+})();
+</script>
+</body>
+</html>
