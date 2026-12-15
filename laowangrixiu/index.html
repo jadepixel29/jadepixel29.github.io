@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老旺日秀梅_老旺日秀梅的品牌故事_老旺日秀梅的生活记事</title>
+<meta name="description" content="老旺日秀梅品牌官方站，介绍老旺日秀梅的品牌缘起、日常记事、匠心手作、会员社区与常见问题，传递朴素、真诚、长久的生活态度。">
+<meta name="keywords" content="老旺日秀梅,老旺日秀梅品牌,老旺日秀梅手作,老旺日秀梅故事">
+<link rel="canonical" href="https://www.laowangrixiumei.example/">
+<meta property="og:title" content="老旺日秀梅_老旺日秀梅的品牌故事_老旺日秀梅的生活记事">
+<meta property="og:description" content="认识老旺日秀梅，一个以日常为根的品牌，讲述朴素的坚持与长久的陪伴。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "老旺日秀梅",
+  "alternateName": "老旺日秀梅官方站",
+  "url": "https://www.laowangrixiumei.example/",
+  "logo": "https://www.laowangrixiumei.example/logo.png",
+  "description": "老旺日秀梅是一个关注日常生活的品牌，聚焦朴素手作、长期陪伴与社区共建。",
+  "foundingDate": "2012-03-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "浙江省杭州市",
+    "streetAddress": "西湖区青舍巷 27 号"
+  },
+  "sameAs": [
+    "https://www.laowangrixiumei.example/weibo",
+    "https://www.laowangrixiumei.example/douyin"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2f6b5f;
+  --brand-deep:#1e4b42;
+  --brand-light:#7fb3a5;
+  --accent:#d98b4a;
+  --accent-soft:#f6e3d1;
+  --ink:#22322f;
+  --ink-soft:#4a5b58;
+  --bg:#f5f8f7;
+  --card:#ffffff;
+  --line:#dbe6e3;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,72,64,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);}
+h3{font-size:clamp(1.1rem,2vw,1.35rem);}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{
+  width:min(92%,var(--maxw));
+  margin-inline:auto;
+}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.24rem;color:var(--brand-deep);
+  letter-spacing:.04em;white-space:nowrap;
+}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 4px 12px rgba(47,107,95,.35);
+}
+.nav-toggle{
+  display:none;
+  background:var(--brand);color:#fff;border:none;
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+  transition:background .25s;
+}
+.nav-toggle:hover{background:var(--brand-deep);}
+.site-nav ul{display:flex;gap:.35rem;flex-wrap:wrap;}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  font-size:.95rem;color:var(--ink-soft);font-weight:500;
+  transition:background .22s,color .22s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:#e7f1ee;color:var(--brand-deep);}
+.site-nav a.active{background:var(--brand);color:#fff;}
+
+@media (max-width:860px){
+  .nav-toggle{display:block;}
+  .site-nav{
+    display:none;width:100%;order:3;
+    border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .site-nav.open{display:block;animation:fadeDown .28s ease;}
+  .site-nav ul{flex-direction:column;gap:.15rem;}
+  .site-nav a{padding:.7rem 1rem;}
+  .header-inner{flex-wrap:wrap;}
+  @keyframes fadeDown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(127,179,165,.35),transparent 55%),
+    radial-gradient(circle at 88% 82%,rgba(217,139,74,.22),transparent 55%),
+    linear-gradient(160deg,#eef5f3 0%,#f7efe7 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.hero-badge{
+  display:inline-block;background:#fff;color:var(--brand-deep);
+  border:1px solid var(--brand-light);
+  padding:.3rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600;
+  margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand);}
+.hero-lead{font-size:1.06rem;color:var(--ink-soft);max-width:36em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:12px;font-weight:600;font-size:.98rem;
+  cursor:pointer;border:2px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,107,95,.28);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--brand-light);}
+.btn-ghost:hover{background:#e7f1ee;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;transform:rotate(-1.2deg);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{transform:none;}
+}
+
+/* ---------- Stats ---------- */
+.stats{
+  background:var(--brand-deep);color:#e9f3f0;
+  padding:1.6rem 0;
+}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;
+}
+.stats-grid strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:#fff;}
+.stats-grid span{font-size:.9rem;color:#bcd6cf;}
+@media (max-width:700px){
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+}
+
+/* ---------- Sections ---------- */
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-alt{background:#fff;}
+.section-head{max-width:720px;margin-bottom:2rem;}
+.section-head .eyebrow{
+  display:inline-block;color:var(--accent);font-weight:700;font-size:.85rem;
+  letter-spacing:.16em;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-soft);}
+
+/* Story */
+.story-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:start;
+}
+.story-text p{color:var(--ink-soft);}
+.story-quote{
+  border-left:4px solid var(--accent);
+  padding:.8rem 1.1rem;background:var(--accent-soft);
+  border-radius:0 12px 12px 0;color:var(--ink);font-weight:500;
+  margin-top:1.2rem;
+}
+.story-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.story-media img{aspect-ratio:3/4;object-fit:cover;}
+
+.timeline{margin-top:1.4rem;border-left:2px dashed var(--brand-light);padding-left:1.1rem;}
+.timeline li{position:relative;padding-bottom:1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.55rem;top:.5rem;
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #e7f1ee;
+}
+.timeline b{color:var(--brand-deep);}
+@media (max-width:860px){
+  .story-grid{grid-template-columns:1fr;}
+  .story-media{order:-1;}
+  .story-media img{aspect-ratio:16/10;}
+}
+
+/* Cards / filters */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;align-items:center;
+}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);cursor:pointer;font-size:.9rem;font-weight:500;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;background:#fff;
+}
+.search-box input{
+  border:none;outline:none;font-size:.92rem;padding:.25rem 0;width:9.5rem;
+  background:transparent;color:var(--ink);
+}
+.search-box label{font-size:.9rem;color:var(--brand-deep);font-weight:600;}
+
+.cards{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fill,minmax(265px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+.card figure{margin:0;overflow:hidden;}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover figure img{transform:scale(1.06);}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-tag{
+  align-self:flex-start;font-size:.76rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand-deep);background:#e7f1ee;padding:.18rem .6rem;border-radius:6px;margin-bottom:.6rem;
+}
+.card h3{margin-bottom:.45rem;font-size:1.08rem;}
+.card p{font-size:.93rem;color:var(--ink-soft);flex:1;}
+.card-actions{
+  display:flex;align-items:center;gap:.6rem;margin-top:.9rem;
+  font-size:.86rem;color:var(--ink-soft);
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.3rem .65rem;cursor:pointer;font-size:.85rem;color:var(--ink-soft);
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-light);color:var(--brand-deep);background:#f1f8f6;}
+.icon-btn.liked{background:#fdeee1;border-color:var(--accent);color:#b65f1c;}
+.icon-btn.saved{background:#e7f1ee;border-color:var(--brand);color:var(--brand-deep);}
+
+.empty-tip{
+  display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-tip.show{display:block;}
+
+/* Feature list */
+.features{
+  display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.3rem;
+  border:1px solid var(--line);transition:transform .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.feature-no{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:700;margin-bottom:.9rem;
+}
+.feature h3{font-size:1.06rem;}
+.feature p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+
+/* News */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:132px 1fr;gap:1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;transition:box-shadow .25s,transform .25s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateX(4px);}
+.news-item img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;}
+.news-item h3{font-size:1.05rem;margin-bottom:.35rem;}
+.news-item p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .5rem;}
+.news-meta{font-size:.82rem;color:#7c8f8b;}
+@media (max-width:560px){
+  .news-item{grid-template-columns:1fr;}
+  .news-item img{aspect-ratio:16/9;}
+}
+
+/* FAQ */
+.faq{max-width:840px;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:#f1f8f6;}
+.faq-q .mark{
+  flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;
+  background:#e7f1ee;color:var(--brand-deep);display:grid;place-items:center;
+  font-size:.9rem;transition:transform .25s,background .25s;
+}
+.faq-item.open .faq-q .mark{background:var(--brand);color:#fff;transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.15rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem;}
+.faq-a p{font-size:.94rem;color:var(--ink-soft);margin:0;}
+
+/* Testimonials */
+.review-grid{
+  display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+}
+.review{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-light);
+  border-radius:14px;padding:1.3rem;
+}
+.review p{font-size:.95rem;color:var(--ink-soft);}
+.review-who{display:flex;align-items:center;gap:.7rem;margin-top:.9rem;}
+.review-who img{width:2.6rem;height:2.6rem;border-radius:50%;object-fit:cover;}
+.review-who b{display:block;font-size:.95rem;color:var(--brand-deep);}
+.review-who span{font-size:.82rem;color:#7c8f8b;}
+
+/* Contact / footer */
+.contact-box{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;
+  background:linear-gradient(150deg,#eef5f3,#f8f0e8);
+  border:1px solid var(--line);border-radius:22px;padding:clamp(1.3rem,3vw,2.2rem);
+}
+.contact-list li{
+  display:flex;gap:.6rem;padding:.45rem 0;font-size:.95rem;color:var(--ink-soft);
+  border-bottom:1px dashed var(--line);
+}
+.contact-list li:last-child{border-bottom:none;}
+.contact-list b{color:var(--brand-deep);flex:0 0 auto;min-width:4.6rem;}
+@media (max-width:820px){.contact-box{grid-template-columns:1fr;}}
+
+.site-footer{
+  background:var(--brand-deep);color:#c7ddd7;padding:2.4rem 0 1.4rem;
+  font-size:.92rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;
+}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer a{color:#c7ddd7;}
+.site-footer a:hover{color:#f0c9a3;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#9fbcb5;
+}
+@media (max-width:740px){.footer-grid{grid-template-columns:1fr;}}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.25rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:80;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(47,107,95,.4);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s,background .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);transform:translateY(-3px);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="老旺日秀梅 首页">
+      <span class="logo-mark" aria-hidden="true">旺</span>老旺日秀梅
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌缘起</a></li>
+        <li><a href="#craft">匠心手作</a></li>
+        <li><a href="#notes">日常记事</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">创立于 2012 年 · 杭州青舍巷</span>
+        <h1 id="hero-title">老旺日秀梅，把日子过成<span>值得记住的样子</span></h1>
+        <p class="hero-lead">老旺日秀梅不是一个匆忙的名字，它来自一间常年亮着灯的小院：旺火、日光、秀气的梅花，是这里最平常也最珍贵的四样东西。十四年间，我们围绕着这四样东西，把一件件手作物、一段段记事、一次次相聚，做成了可以被反复使用的日常。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#craft">了解手作系列</a>
+          <a class="btn btn-ghost" href="#about">读品牌故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=80" alt="老旺日秀梅小院窗台上摆放的梅花枝与手作陶罐">
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="品牌数据概览">
+    <div class="container stats-grid">
+      <div><strong>14</strong><span>年持续经营</span></div>
+      <div><strong>3.6 万</strong><span>位长期会员</span></div>
+      <div><strong>120+</strong><span>款在售手作</span></div>
+      <div><strong>68 场</strong><span>线下共学会</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">BRAND ORIGIN</span>
+        <h2>老旺日秀梅的品牌缘起</h2>
+        <p>一个品牌为什么要叫“老旺日秀梅”？这四个字拆开看，是柴火、天光、枝叶与人情；合起来看，是我们理解的日常秩序。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-text">
+          <h3>从一间后院作坊开始</h3>
+          <p>2012 年春天，老旺日秀梅的第一间作坊落在杭州西湖区的青舍巷。院子不大，南墙根种着一株老梅，冬天开花，春天结果，夏天只剩一树浓荫。屋里的炉子常年不灭，因为陶土要醒、面糊要发、草木染要煮，火候是一切的起点。</p>
+          <p>最初我们只做三件事：手拉陶杯、草木染布巾、以及一本记满配方与天气的册子。册子后来成了《老旺日秀梅日常记事》，被老客们称作“能翻很多年的日历”。我们发现，人们真正想要的不是某一件器物，而是一种可以慢下来的生活证据。</p>
+          <p>于是品牌逐渐扩展：从器物到食物，从食物到住居，从住居走到人与人的相聚。老旺日秀梅这条路走得不快，但每一步都留下了可被复用的经验——哪一种泥更适合常喝热茶，哪一季的梅子适合做酱，哪一间院子的光最合适晾晒。</p>
+          <div class="story-quote">“好日子不是过出来的热闹，是留下来的痕迹。”——老旺日秀梅创始人 林秀梅</div>
+          <ul class="timeline" aria-label="品牌发展时间线">
+            <li><b>2012 年</b>：青舍巷后院作坊成立，首批陶杯与草木染布巾面世。</li>
+            <li><b>2016 年</b>：发布《老旺日秀梅日常记事》，建立四季节气工具体系。</li>
+            <li><b>2019 年</b>：围炉共学会启动，以共做、共食、共记为主题，每年固定八场。</li>
+            <li><b>2022 年</b>：老旺日秀梅会员社区上线，手作产品开始提供终身修补服务。</li>
+            <li><b>2026 年</b>：在家乡湖州增设第二作坊，专注大件陶器与冬季梅酱工坊。</li>
+          </ul>
+        </div>
+        <figure class="story-media">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=80" alt="老旺日秀梅青舍巷作坊内部，木架上整齐摆放着陶杯与染布">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="craft">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">HANDCRAFT</span>
+        <h2>老旺日秀梅的匠心手作</h2>
+        <p>我们坚持“慢工但不低效”：每件手作物都附有配方卡与养护说明，用坏了可以修，用旧了可以再认。点击标签或输入关键词可筛选你感兴趣的手作方向。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="手作分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter=" pottery">陶器</button>
+        <button class="chip" data-filter="food">风物食物</button>
+        <button class="chip" data-filter="textile">草木染</button>
+        <button class="chip" data-filter="home">日常器物</button>
+        <span class="search-box">
+          <label for="craftSearch">搜索</label>
+          <input id="craftSearch" type="search" placeholder="如 陶杯 / 梅酱" autocomplete="off">
+        </span>
+      </div>
+
+      <div class="cards" id="craftCards">
+        <article class="card" data-cat="pottery" data-keywords="陶杯 陶瓷 茶具 手工">
+          <figure><img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=700&q=80" alt="老旺日秀梅手拉陶杯，杯身保留柴烧火痕"></figure>
+          <div class="card-body">
+            <span class="card-tag">陶器</span>
+            <h3>柴烧陶杯 · 火痕系列</h3>
+            <p>使用浙江本地陶土，1320℃ 柴窑连烧 26 小时。杯身每一道火痕都不可复制，握感厚实，适合长期喝热水与老茶。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="点赞柴烧陶杯">♥ 赞 <span>128</span></button>
+              <button class="icon-btn save" aria-label="收藏柴烧陶杯">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-keywords="梅酱 青梅 食物 果酱 冬季">
+          <figure><img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=700&q=80" alt="老旺日秀梅冬季手工梅酱，装在玻璃罐中"></figure>
+          <div class="card-body">
+            <span class="card-tag">风物食物</span>
+            <h3>冬制青梅酱 · 低糖版</h3>
+            <p>每年冬季取当季青梅，慢火熬煮四小时，不加增稠剂与香精。酸味先到，甜味随后，适合配粥、配烤面包，也适合调饮。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="点赞冬制青梅酱">♥ 赞 <span>94</span></button>
+              <button class="icon-btn save" aria-label="收藏冬制青梅酱">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="textile" data-keywords="草木染 布巾 棉麻 染色">
+          <figure><img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=700&q=80" alt="老旺日秀梅草木染棉麻布巾，呈现淡青色纹路"></figure>
+          <div class="card-body">
+            <span class="card-tag">草木染</span>
+            <h3>蓝靛与梅枝染布巾</h3>
+            <p>棉麻混纺，经历六次浸染与氧化。布面留有植物纹路，吸水性好，越洗越软。可作为茶席垫、餐巾或收纳包布。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="点赞蓝靛与梅枝染布巾">♥ 赞 <span>112</span></button>
+              <button class="icon-btn save" aria-label="收藏蓝靛与梅枝染布巾">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-keywords="储物 收纳 陶罐 日常器物">
+          <figure><img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=700&q=80" alt="老旺日秀梅日常器物系列陶罐，置于木桌上"></figure>
+          <div class="card-body">
+            <span class="card-tag">日常器物</span>
+            <h3>醒茶与储物陶罐</h3>
+            <p>双口密封设计，罐内上釉、罐外保留泥土颗粒感。干燥、避光、不易跑味，是茶叶、干货与手工皂的常用容器。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="点赞醒茶与储物陶罐">♥ 赞 <span>76</span></button>
+              <button class="icon-btn save" aria-label="收藏醒茶与储物陶罐">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-keywords="梅子酒 酒 食物 浸泡">
+          <figure><img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=700&q=80" alt="老旺日秀梅浸泡工艺制作的梅子酒，玻璃瓶透着琥珀色"></figure>
+          <div class="card-body">
+            <span class="card-tag">风物食物</span>
+            <h3>三百日梅子酒</h3>
+            <p>以青梅与米酒按固定比例浸泡满一年，期间每季翻动一次。酒体清亮，果香明显，饮时加冰或兑苏打水皆宜。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="点赞三百日梅子酒">♥ 赞 <span>141</span></button>
+              <button class="icon-btn save" aria-label="收藏三百日梅子酒">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="textile" data-keywords="围裙 布 棉麻 工作服">
+          <figure><img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=700&q=80" alt="老旺日秀梅棉麻手作围裙，挂在作坊木钩上"></figure>
+          <div class="card-body">
+            <span class="card-tag">草木染</span>
+            <h3>工坊棉麻围裙</h3>
+            <p>为长时间做手工的人设计：宽肩带减压，双前袋放得下工具，下摆略长。洗过几次后布面会形成自己的使用痕迹。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="点赞工坊棉麻围裙">♥ 赞 <span>88</span></button>
+              <button class="icon-btn save" aria-label="收藏工坊棉麻围裙">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的手作，换个关键词试试，例如“陶”“梅”“布”“罐”。</p>
+    </div>
+  </section>
+
+  <section class="section" id="notes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">DAILY NOTES</span>
+        <h2>老旺日秀梅的日常记事</h2>
+        <p>《日常记事》是我们的公开笔记，记录天气、配方、工具与季节。下面四条，是近期在会员社区中反响最好的片段。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=400&q=80" alt="老旺日秀梅记事本摊开在木桌上，写有配方与天气记录">
+          <div>
+            <h3>记一次雨天醒泥：湿度 82% 的陶土改了三次水</h3>
+            <p>梅雨季的陶土吸湿快，按平日的配方会发黏。我们分三次调整水量，把醒泥时间从六小时延长到十小时，成品率反而比晴天高。结论写进了季度配方表。</p>
+            <div class="news-meta">2026 年 11 月 18 日 · 陶作笔记</div>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=400&q=80" alt="老旺日秀梅院中老梅树在初冬结出花苞">
+          <div>
+            <h3>院中老梅今年开花早了十一天</h3>
+            <p>气温回落得快，南墙那株老梅在十二月上旬就鼓出花苞。制酱组据此把青梅收购计划提前，并预留了一批低温慢腌的批次，用于明年的梅酱与梅子酒。</p>
+            <div class="news-meta">2026 年 10 月 29 日 · 院落观察</div>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=400&q=80" alt="老旺日秀梅围炉共学会现场，人们围坐手工桌旁">
+          <div>
+            <h3>第 68 场围炉共学会：一整天只做一只杯子</h3>
+            <p>从揉泥到上架，所有参与者都完成了同一只杯子。下午四点开窑，有人的杯子裂了，但没有一个人离场。我们把那次共学会的工具清单公开在了会员社区。</p>
+            <div class="news-meta">2026 年 9 月 12 日 · 共学会</div>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=400&q=80" alt="老旺日秀梅会员邮寄的布巾与手写卡片">
+          <div>
+            <h3>会员寄回了十年前的布巾，我们把补痕留了下来</h3>
+            <p>一位会员把当年买的布巾寄回修补，边缘已经磨薄。我们没有换新，而是用同色线补了三道痕。她说这是她家厨房里最耐用的一块布，这句话我们贴在了修补间墙上。</p>
+            <div class="news-meta">2026 年 8 月 5 日 · 修补间</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">BRAND NEWS</span>
+        <h2>老旺日秀梅近期动态</h2>
+        <p>从作坊到社区，老旺日秀梅的每一步进展都保持公开，也欢迎老客与新人一同参与。</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <div class="feature-no">01</div>
+          <h3>湖州第二作坊启用</h3>
+          <p>新作坊专注大件陶器与冬季梅酱工坊，配备独立柴窑与低温腌制间，可承接共学会的参观与体验。</p>
+        </article>
+        <article class="feature">
+          <div class="feature-no">02</div>
+          <h3>终身修补服务升级</h3>
+          <p>2026 年起，老旺日秀梅所有陶器与布艺产品均支持每年一次免费修补，只需在会员社区提交修补登记。</p>
+        </article>
+        <article class="feature">
+          <div class="feature-no">03</div>
+          <h3>《日常记事》第十册发布</h3>
+          <p>新一册收录了 26 个季节配方、12 组陶泥试验数据，以及会员贡献的家常做法，已随包裹开始分发。</p>
+        </article>
+        <article class="feature">
+          <div class="feature-no">04</div>
+          <h3>会员社区新增“共做”板块</h3>
+          <p>支持按城市、按器具、按季节查找同一兴趣的人，发起小规模共做活动，老旺日秀梅提供工具清单与配方支持。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">VOICES</span>
+        <h2>来自会员的真实声音</h2>
+        <p>他们用最普通的方式使用老旺日秀梅的东西：每天喝水、每天做饭、每天擦桌子。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <p>“买了三只陶杯，两年下来摔了两只、养了一只。没摔的那只茶味最稳，杯底的火痕都磨亮了。老旺日秀梅是真的能陪你过日子的。” </p>
+          <div class="review-who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="老旺日秀梅会员苏青的头像">
+            <div><b>苏青</b><span>会员 · 杭州 · 加入 4 年</span></div>
+          </div>
+        </article>
+        <article class="review">
+          <p>“梅酱的酸是亮的，不是闷的。我把瓶子留着种小葱，瓶身的手写标签一直没舍得撕。老旺日秀梅连一个罐子都想得很周到。”</p>
+          <div class="review-who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="老旺日秀梅会员周慕的头像">
+            <div><b>周慕</b><span>会员 · 宁波 · 加入 2 年</span></div>
+          </div>
+        </article>
+        <article class="review">
+          <p>“共学会那天我什么都没做出来，但我学会了看火。回来自己搭了个小电窑，现在能做歪歪扭扭的杯子了，老旺日秀梅的笔记帮了大忙。”</p>
+          <div class="review-who">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="老旺日秀梅会员林知的头像">
+            <div><b>林知</b><span>会员 · 苏州 · 加入 3 年</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于老旺日秀梅的常见问答</h2>
+        <p>我们整理了新朋友最常问的六个问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">老旺日秀梅的手作产品会不会每件都不一样？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。柴烧火痕、草木染色阶与手工拉坯的厚薄差异，是我们刻意保留的痕迹。我们会在产品页标注可接受的外观浮动范围，便于判断。<span>每件产品都会附带配方卡与养护说明，若外观差异超出标注范围，可申请更换。</span></p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何加入老旺日秀梅会员社区？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在官网提交邮箱或手机号即可注册，注册后可参与共学会报名、查看《日常记事》电子版、提交修补登记，并在“共做”板块发起小规模活动。会员没有年费，也没有强制消费门槛。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">修补服务具体包含什么？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>陶器包含裂缝清创、金缮或同色补泥烧修，布艺包含补片、重新锁边与染色回补。每位会员每年可免费申请一次，超出次数按成本收取材料费。修补周期通常为 15 至 30 个工作日。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">风物食物类产品如何保证品质？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>青梅来自固定合作的果园，每年只取当季一次；腌制剂型与糖度由制酱组逐批记录，成品需在低温间静置观察。每罐标签上都有批次号，可在会员社区查询该批次的原料与工艺记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以到青舍巷或湖州作坊参观吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。青舍巷作坊每周三、周六下午开放参观，需提前一天预约；湖州第二作坊每月安排两场共学会参观，名额有限，具体时间以会员社区公告为准。参观时不接待儿童进入窑区。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">老旺日秀梅是否支持企业定制？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持。我们可提供带定制标签的陶罐、布巾礼盒与《日常记事》联名册，起订量根据品类不同，一般陶器为 50 件起、布艺为 80 件起。定制需预留 45 天生产周期，请联系我们的品牌对接人。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CONTACT</span>
+        <h2>与老旺日秀梅取得联系</h2>
+        <p>无论是想报名共学会、申请修补，还是想聊聊自己的日常，都欢迎写信给我们。我们会在两个工作日内回复。</p>
+      </div>
+      <div class="contact-box">
+        <div>
+          <h3>两间作坊与办公地址</h3>
+          <ul class="contact-list">
+            <li><b>青舍巷</b>浙江省杭州市西湖区青舍巷 27 号（陶作与修补）</li>
+            <li><b>湖州坊</b>浙江省湖州市吴兴区东苕溪路 9 号（大件陶器与梅酱工坊）</li>
+            <li><b>开放时间</b>周三、周六 14:00—18:00，参观需提前预约</li>
+            <li><b>联系邮箱</b><a href="mailto:hello@laowangrixiumei.example">hello@laowangrixiumei.example</a></li>
+            <li><b>会员热线</b>0571-0000 0000（工作日 10:00—17:00）</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:hello@laowangrixiumei.example">写信给老旺日秀梅</a>
+            <button class="btn btn-ghost" id="subscribeBtn" type="button">订阅日常记事</button>
+          </div>
+        </div>
+        <figure style="margin:0;border-radius:16px;overflow:hidden;box-shadow:var(--shadow);">
+          <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=700&q=80" alt="老旺日秀梅作坊门口的木质招牌与院内石阶" style="aspect-ratio:4/3;object-fit:cover;">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>老旺日秀梅</h4>
+      <p>一个以日常为根的手作品牌。旺火、日光、秀梅与人与人之间的往来，构成了老旺日秀梅全部的内容。我们相信朴素的东西更耐用，也更容易被记住。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#about">品牌缘起</a></li>
+        <li><a href="#craft">匠心手作</a></li>
+        <li><a href="#notes">日常记事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>品牌关键词</h4>
+      <p><a href="#about">老旺日秀梅品牌故事</a> · <a href="#craft">老旺日秀梅手作</a> · <a href="#contact">老旺日秀梅作坊</a></p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 老旺日秀梅 版权所有</span>
+    <span>页面更新于 2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#craftCards .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('craftSearch');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.innerText + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.icon-btn.like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      span.textContent = liked ? n + 1 : (n - 1);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.icon-btn.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.querySelector('.mark').textContent = open ? '＋' : '+';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 订阅提示 */
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    showToast('已提交订阅意向，请留意邮箱通知');
+  });
+
+  /* 导航当前项高亮 */
+  var sections = ['about','craft','notes','news','faq','contact'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY + 140;
+    var activeId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= y) activeId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + activeId);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
